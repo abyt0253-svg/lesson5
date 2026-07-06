@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+   
+</head>
+
+<style>
+  /* Контейнер для всех блюд */
+.meals {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+/* Сама карточка */
+.meals > div {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 10px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Плавность */
+    background: #fff;
+    text-align: center;
+}
+
+/* Эффект при наведении */
+.meals > div:hover {
+    transform: translateY(-10px); /* Карточка чуть поднимается */
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2); /* Появляется тень */
+}
+
+/* Настройка изображения */
+.meals img {
+    max-width: 100%;
+    border-radius: 4px;
+}
+
+/* Ссылка */
+.meals a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    display: block;
+    margin-top: 10px;
+}
+</style>
+
+<body>
+  
+    
+    <div class="meals"></div>
+
+    <script src="./app.js"></script>
+</body>
+</html>
